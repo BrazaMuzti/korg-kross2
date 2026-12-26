@@ -1,0 +1,73 @@
+# Miscellaneous
+*.class
+*.log
+hs_err_pid*
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# Local diagnostic logs, virtualenvs & Flatpak cache
+logs/
+/kross
+.venv/
+.flatpak-builder/
+
+# IntelliJ / IDE
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+build/
+
+# Symbolication & obfuscation
+app.*.symbols
+app.*.map.json
+
+# Local binary release artifacts (jangan upload ke Git)
+*.apk
+*.aab
+*.AppImage
+*.exe
+*.msi
+*.deb
+*.rpm
+*.flatpak
+
+# Android local build & Gradle caches
+/android/app/debug
+/android/app/profile
+/android/app/release
+/android/build/
+/android/.gradle/
+/android/.kotlin/
+/android/local.properties
+
+# Secrets, signing keys & environment configs
+key.properties
+**/key.properties
+*.jks
+**/*.jks
+*.keystore
+**/*.keystore
+*.p12
+*.pem
+.env
+.env.*
